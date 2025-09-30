@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_pink_bg"
+    android:padding="16dp">
+
+    <!-- Top app bar with back arrow -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary"
+        app:title="History"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- Empty state message -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="No emotions logged yet 💭"
+        android:textAlignment="center"
+        android:textSize="16sp"
+        android:textColor="@color/dark_pink"
+        android:visibility="gone"
+        android:padding="16dp" />
+
+    <!-- Summary button (opens date picker -> dialog) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Summary"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"
+        android:padding="14dp"
+        android:background="@drawable/view_events_button_bg"
+        android:textColor="@android:color/white" />
+
+    <!-- Clear all history -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnClear"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Clear history"
+        android:textAllCaps="false"
+        android:backgroundTint="#B00020"
+        android:textColor="@android:color/white" />
+
+    <!-- Logged events list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvEvents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+</LinearLayout>
