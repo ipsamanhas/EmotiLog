@@ -1,0 +1,1 @@
+Emotilog is an Android app that allows users to quickly log their feelings or significant events by pressing emoticon buttons. The app enables users to easily record each selected emoticon along with the corresponding timestamp, and then provide a summary of logs by frequency over a specified period.
